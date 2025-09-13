@@ -1,0 +1,91 @@
+html, body {
+    margin: 0;
+    padding: 0;
+    font-family: Arial, sans-serif;;
+    
+
+}
+#logo {
+    background-color: red;
+
+}
+header {
+    display: flex;
+    flex-wrap: wrap;
+    
+}
+header article {
+    border: 5px;
+}
+.menuimg {
+    width: 20px;
+    justify-content:center;
+    padding-top: 14px;
+    align-items: center;
+    height: 20px;
+}
+.menuimg2 {
+    width: 100%;
+    justify-content:center;
+    
+    height: 100%;
+}
+.menu p {
+    text-align: justify center;
+    padding-left: 2px;
+}
+.menu {
+    width: 100px;
+    height: 50px;
+    display: flex;
+    
+    text-align: center;
+    justify-content: center;
+}
+main {
+    background: linear-gradient(to bottom,red,white);
+    max-height: 40%;
+    max-width: 100%;
+    padding: 0;
+    margin: auto;
+    text-align: center ;
+    border-bottom: solid black 2px;
+    
+}
+p {
+    text-align: center ;
+}
+
+#banner {
+    max-width: 80%;
+    max-height: 600px;
+    padding: 5%;
+    
+    margin: auto;
+}
+section {
+    display: flex;
+    flex-wrap: wrap;
+    align-items: center;
+
+    
+}
+.juego {
+
+    text-align: center;
+    border: solid black 1px;
+    padding: 4%;
+}
+.img3 {
+    max-width: 200px;
+    max-height: 160px;
+    margin: auto;
+    
+}
+
+.but2 {
+    background-color: royalblue;
+}
+.but1 {
+    background-color: red;
+}
